@@ -1,0 +1,22 @@
+.board-row {
+  clear: both;
+  content: "";
+  display: table;
+  width: 5000px;
+  margin-left: 30%;
+}
+
+.square {
+  background: #fff;
+  border: 1px solid #999;
+  float: left;
+  font-size: 100px;
+  font-weight: bold;
+  line-height: 34px;
+  height: 200px;
+  width: 200px;
+  margin-left: auto;
+  margin-top: auto;
+  padding: 0;
+  text-align: center;
+}
